@@ -1,0 +1,13 @@
+export const foods = [
+  { id: 1, name: "Classic Veg Burger", category: "Burgers", restaurant: "The Urban Kitchen", price: 129, rating: 4.6, time: "20 min", tag: "Bestseller", image: "https://images.unsplash.com/photo-1568901346375-23c9450c58cd?w=700&q=85", description: "Crispy vegetable patty, fresh lettuce and our signature sauce." },
+  { id: 2, name: "Margherita Pizza", category: "Pizza", restaurant: "Pizza Street", price: 249, rating: 4.7, time: "25 min", tag: "Popular", image: "https://images.unsplash.com/photo-1574071318508-1cdbab80d002?w=700&q=85", description: "Classic tomato sauce, mozzarella and fragrant basil." },
+  { id: 3, name: "Chicken Biryani", category: "Biryani", restaurant: "Biryani House", price: 229, rating: 4.8, time: "30 min", tag: "Chef's pick", image: "https://images.unsplash.com/photo-1563379091339-03246963d96c?w=700&q=85", description: "Aromatic basmati rice layered with spiced chicken." },
+  { id: 4, name: "Loaded French Fries", category: "Snacks", restaurant: "The Urban Kitchen", price: 99, rating: 4.4, time: "15 min", image: "https://images.unsplash.com/photo-1573080496219-bb080dd4f877?w=700&q=85", description: "Golden fries with herbs and a creamy seasoning." },
+  { id: 5, name: "Paneer Tikka Pizza", category: "Pizza", restaurant: "Pizza Street", price: 299, rating: 4.7, time: "25 min", tag: "Spicy", image: "https://images.unsplash.com/photo-1593560708920-61dd98c46a4e?w=700&q=85", description: "Tandoori paneer, peppers, onion and melted cheese." },
+  { id: 6, name: "Crispy Chicken Burger", category: "Burgers", restaurant: "The Urban Kitchen", price: 179, rating: 4.5, time: "20 min", image: "https://images.unsplash.com/photo-1606755962773-d324e0a13086?w=700&q=85", description: "Crunchy chicken fillet with lettuce and house mayo." },
+  { id: 7, name: "Veg Dum Biryani", category: "Biryani", restaurant: "Biryani House", price: 189, rating: 4.5, time: "30 min", image: "https://images.unsplash.com/photo-1589302168068-964664d93dc0?w=700&q=85", description: "Slow-cooked basmati rice with vegetables and spices." },
+  { id: 8, name: "Chocolate Brownie", category: "Desserts", restaurant: "The Urban Kitchen", price: 119, rating: 4.8, time: "15 min", image: "https://images.unsplash.com/photo-1606313564200-e75d5e30476c?w=700&q=85", description: "Rich chocolate brownie with a soft fudgy centre." },
+  { id: 9, name: "Masala Dosa", category: "Indian", restaurant: "The Urban Kitchen", price: 139, rating: 4.6, time: "20 min", image: "https://images.unsplash.com/photo-1668236543090-82eba5ee5976?w=700&q=85", description: "Golden crisp dosa filled with spiced potato masala." }
+];
+
+export const categories = ["All", "Pizza", "Burgers", "Biryani", "Snacks", "Indian", "Desserts"];
